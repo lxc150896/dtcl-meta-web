@@ -9,8 +9,8 @@ export const TFT = {
   playStoreUrl: "https://play.google.com/store/apps/details?id=com.hanisoft.team.builder.guide",
   appStoreUrl: "https://apps.apple.com/vn/app/%C4%91%E1%BB%99i-h%C3%ACnh-m%E1%BA%A1nh-%C4%91tcl-tft-trend/id6752505303?l=vi",
   webPath: "/tft",
-  lastUpdated: "November 7, 2026",
-  lastUpdatedIso: "2026-11-07",
+  lastUpdated: "December 27, 2026",
+  lastUpdatedIso: "2026-12-27",
 };
 
 export function JsonLd({ data }: { data: object }) {
@@ -19,6 +19,14 @@ export function JsonLd({ data }: { data: object }) {
       type="application/ld+json"
       dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
     />
+  );
+}
+
+export function A({ href, children }: { href: string; children: React.ReactNode }) {
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer" className="text-yellow-300 underline underline-offset-4">
+      {children}
+    </a>
   );
 }
 
@@ -113,13 +121,13 @@ export default function TftShell({
   intro,
   children,
 }: {
-  active: "home" | "support" | "privacy";
+  active: "home" | "support" | "privacy" | "terms";
   eyebrow: string;
   title: string;
   intro: React.ReactNode;
   children: React.ReactNode;
 }) {
-  const navItem = (key: "home" | "support" | "privacy", label: string) => (
+  const navItem = (key: "home" | "support" | "privacy" | "terms", label: string) => (
     <Link
       href={key === "home" ? TFT.basePath : `${TFT.basePath}/${key}`}
       aria-current={active === key ? "page" : undefined}
@@ -159,6 +167,7 @@ export default function TftShell({
             {navItem("home", "Home")}
             {navItem("support", "Support")}
             {navItem("privacy", "Privacy")}
+            {navItem("terms", "Terms")}
           </nav>
         </header>
 
@@ -176,10 +185,11 @@ export default function TftShell({
           <p>
             © {new Date().getFullYear()} {TFT.name}. {TFT.tagline}
           </p>
-          <p className="flex justify-center gap-4">
+          <p className="flex flex-wrap justify-center gap-4">
             <Link href={TFT.basePath} className="hover:text-slate-300">Home</Link>
             <Link href={`${TFT.basePath}/support`} className="hover:text-slate-300">Support</Link>
             <Link href={`${TFT.basePath}/privacy`} className="hover:text-slate-300">Privacy Policy</Link>
+            <Link href={`${TFT.basePath}/terms`} className="hover:text-slate-300">Terms</Link>
             <Link href="/" className="hover:text-slate-300">All apps</Link>
             <a href={`mailto:${TFT.email}`} className="hover:text-slate-300">Contact</a>
           </p>
