@@ -1,3 +1,4 @@
+import { BRICKLY } from "./brickly/_components/BricklyShell";
 import { BUBBLINK } from "./fast-pop-push/_components/BubblinkShell";
 import { LEAP_LICK } from "./leap-lick/_components/LeapLickShell";
 import { SHARDORA } from "./shardora/_components/ShardoraShell";
@@ -89,5 +90,19 @@ export const PRODUCTS: Product[] = [
     accent: "#F59E0B",
     appStoreUrl: STACK_FACTORY.appStoreUrl,
     playStoreUrl: STACK_FACTORY.playStoreUrl,
+  },
+  {
+    slug: "brickly",
+    name: BRICKLY.name,
+    kind: "App",
+    genre: "Construction calculator",
+    description:
+      "18 construction calculators, project cost estimates and client quotes as a PDF or image. Works offline.",
+    href: BRICKLY.basePath,
+    icon: `${BRICKLY.img}/icon-192.png`,
+    emoji: "🧱",
+    accent: "#FFC629",
+    appStoreUrl: BRICKLY.appStoreUrl,
+    playStoreUrl: BRICKLY.playStoreUrl,
   },
 ];
