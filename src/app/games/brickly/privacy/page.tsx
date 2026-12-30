@@ -20,9 +20,10 @@ export default function Page() {
         <p>Brickly has <strong className="text-white">no account and no server of its own</strong>. Everything you enter stays on your device. We do not collect, sell or share your personal information.</p>
       </Section>
       <Section id="device" title="Data stored on your device">
-        <p>Your projects, measurements, material prices, client names, phone numbers and addresses, business details (name, tax ID, email, logo, seal or signature image), quotes and payment stages are saved only in the app’s storage on your device. We never receive them.</p>
-        <p>The logo and seal images you choose from your photo library are resized and kept inside the app. Brickly only reads the photo you pick.</p>
-        <p>When you share a quote (image or PDF) or export a backup file, you choose where it goes (for example a messaging app or your files). That sharing happens under the policy of the app you send it to.</p>
+        <p>Your projects, measurements, material prices, client names, phone numbers and addresses, business details (name, tax ID, email, logo, seal or signature image), job site photos, client signatures drawn on screen, quotes, invoices and payment stages are saved only in the app’s storage on your device. We never receive them.</p>
+        <p>The logo, seal and job site photos you choose from your photo library are resized and kept inside the app. Brickly only reads the photos you pick.</p>
+        <p>Camera: Brickly asks for camera access only when you tap “Take a photo” to add a job site picture to a quote. The picture stays on your device and is never sent to us. You can refuse, or turn access off in your device settings; the rest of the app keeps working.</p>
+        <p>When you share a quote (image or PDF), a spreadsheet or a backup file (which includes your photos and signatures), you choose where it goes (for example a messaging app or your files). That sharing happens under the policy of the app you send it to.</p>
         <p>Deleting the app deletes this data. Keep a backup file if you want to restore it later.</p>
       </Section>
       <Section id="ads" title="Advertising">

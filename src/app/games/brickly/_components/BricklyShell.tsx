@@ -10,7 +10,7 @@ export const BRICKLY = {
   // Fill in when the app is live; an empty link shows "Coming soon".
   appStoreUrl: "",
   playStoreUrl: "",
-  lastUpdated: "December 24, 2026",
+  lastUpdated: "December 30, 2026",
 };
 
 type Tab = "home" | "privacy" | "support" | "terms";
