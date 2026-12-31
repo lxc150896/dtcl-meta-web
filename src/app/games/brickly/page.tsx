@@ -24,8 +24,8 @@ const SCREENSHOTS = [
   "Send pro quotes in minutes",
   "Know exactly what to order",
   "Price by area and see your margin",
-  "18 calculators for every trade",
-  "Price materials and labor",
+  "21 calculators for every trade",
+  "Get extra work signed off",
   "Track every payment stage",
   "Know your profit on every job",
   "Your logo and seal on quotes",
@@ -34,16 +34,18 @@ const SCREENSHOTS = [
 const FEATURES = [
   ["21 calculators", "Concrete, brick, stairs, excavation, roof framing, plaster, paint, tiles, drywall, flooring, roofing, rebar and more, with a waste allowance you can change."],
   ["Metric or imperial", "Switch units at any time. Local cement bags, brick sizes and suggested prices are built in for 18 regions."],
-  ["Projects and costs", "Combine calculations into one material list, then add your own prices and labor."],
+  ["Projects and costs", "Combine calculations into one material list, then add your own prices and labor. Save a job as a template and reuse it."],
   ["Client quotes", "Send a quote as a PDF or image, with a separate internal copy for you."],
   ["Payment stages", "Tick each payment as it arrives and see what is still to collect."],
+  ["Change orders", "Price extra work, get the client to sign it on your phone, and the contract total updates by itself."],
+  ["Money spent", "Log what each job really costs. Pro Contractor shows the actual profit or loss."],
   ["Works offline", "No account needed. Your projects stay on your phone."],
 ];
 
 const PLANS = [
   ["Free", "All 21 calculators and the unit converter, up to 3 projects. Includes ads, and quotes carry a watermark."],
-  ["Pro", "One-time purchase. No ads, unlimited projects, quotes without the watermark, spreadsheet export and more photos per project."],
-  ["Pro Contractor", "Monthly or yearly subscription. Everything in Pro, plus branded quotes, client copy options and the internal copy with your expected margin."],
+  ["Pro", "One-time purchase. No ads, unlimited projects, change orders and job templates, quotes without the watermark, spreadsheet export and more photos per project."],
+  ["Pro Contractor", "Monthly or yearly subscription. Everything in Pro, plus branded quotes, client copy options and the internal copy with your expected margin, and actual profit or loss for each job."],
 ];
 
 function StoreBadge({ store, url }: { store: string; url: string }) {

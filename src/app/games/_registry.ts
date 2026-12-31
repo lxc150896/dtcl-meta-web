@@ -97,7 +97,7 @@ export const PRODUCTS: Product[] = [
     kind: "App",
     genre: "Construction calculator",
     description:
-      "18 construction calculators, project cost estimates and client quotes as a PDF or image. Works offline.",
+      "21 construction calculators, project cost estimates, change orders and client quotes as a PDF or image. Works offline.",
     href: BRICKLY.basePath,
     icon: `${BRICKLY.img}/icon-192.png`,
     emoji: "🧱",

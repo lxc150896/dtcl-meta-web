@@ -19,9 +19,9 @@ export const LEAP_LICK = {
   img: "/images/leap-lick",
   bundleId: "com.hanisoft.leaplick",
   playStoreUrl: "https://play.google.com/store/apps/details?id=com.hanisoft.leaplick",
-  // Per-store flags. Flip playStoreLive to true once Android is public.
+  // Per-store flags: false shows "Coming soon".
   appStoreLive: true,
-  playStoreLive: false,
+  playStoreLive: true,
   appStoreUrl: "https://apps.apple.com/us/app/leap-lick-frog-platformer/id6825873395",
   lastUpdated: "October 23, 2026",
   lastUpdatedIso: "2026-10-23",

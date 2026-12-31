@@ -17,9 +17,8 @@ export const SHARDORA = {
     { file: "screenshot-6.webp", alt: "title screen" },
   ],
   playStoreUrl: "https://play.google.com/store/apps/details?id=com.hanisoft.shardora",
-  // iOS is not public yet: the badge shows "Coming soon" until appStoreLive is flipped to true.
-  appStoreLive: false,
-  appStoreUrl: "https://apps.apple.com/app/id6821784056",
+  appStoreLive: true,
+  appStoreUrl: "https://apps.apple.com/us/app/shardora-gem-match-puzzle/id6821784056",
   lastUpdated: "October 11, 2026",
 };
 
